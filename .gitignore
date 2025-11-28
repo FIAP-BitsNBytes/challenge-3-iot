@@ -1,0 +1,4 @@
+data_faces/*
+*.yml
+.venv/
+__pycache__/
